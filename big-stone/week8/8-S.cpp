@@ -35,10 +35,15 @@ void dijkstra(int start, vector<pair<int,int>> *adj)
     }
 }
 
+void fastIO()
+{
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    cout.tie(nullptr);
+}
 int main()
 {
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL); cout.tie(NULL);
+    fastIO();
     cin >> T;
     while (T--)
     {

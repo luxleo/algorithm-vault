@@ -13,6 +13,7 @@ void update(int idx, int val)
     while (idx < max_tree_size)
     {
         tree[idx] += val;
+        tree[idx] += val;
         idx += (idx & -idx);
     }
 }
