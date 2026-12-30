@@ -21,6 +21,22 @@ void dfs(int y, int x)
     }
 }
 
+void combi(){
+    for(int i=0; i<wall.size(); i++){
+        for(int j=0; j<i; j++){
+            for(int k=0; k<j; k++){
+                mp[wall[i].first][wall[i].second] = 1;
+                mp[wall[j].first][wall[j].second] = 1;
+                mp[wall[k].first][wall[k].second] = 1;
+                ret = max(ret,solve());
+                mp[wall[i].first][wall[i].second] = 0;
+                mp[wall[j].first][wall[j].second] = 0;
+                mp[wall[k].first][wall[k].second] = 0;
+            }
+        }
+    }
+}
+
 int solve()
 {
     fill(&vst[0][0], &vst[0][0] + 8*8, 0);
